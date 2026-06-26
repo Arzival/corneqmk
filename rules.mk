@@ -1,0 +1,14 @@
+# Trackpad Cirque
+POINTING_DEVICE_ENABLE = yes
+POINTING_DEVICE_DRIVER = cirque_pinnacle_i2c
+SPLIT_POINTING_ENABLE = yes
+
+# Mouse keys
+MOUSEKEY_ENABLE = yes
+
+# RGB - solo RGBLIGHT, no RGB Matrix
+RGBLIGHT_ENABLE = yes
+RGB_MATRIX_ENABLE = no
+
+# OLED
+OLED_ENABLE = yes
